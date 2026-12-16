@@ -1,6 +1,6 @@
 {
   "name": "bf16-ai-sdk-provider",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Official Vercel AI SDK provider for bf16.ai 1M-context uncensored LLM APIs (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3.1 Pro) with prompt caching and strict Zero Data Retention",
   "type": "module",
   "main": "./dist/index.js",

@@ -48,8 +48,7 @@ const customBf16 = createBf16({
 Query the live public catalog anytime at `GET https://api.bf16.ai/v1/models` or visit [bf16.ai/models](https://bf16.ai/models):
 
 - `deepseek/deepseek-v4.1-flash-uncensored` (DeepSeek V4.1 Flash 1214 — 1M context, 131K max out, vision, tools, reasoning, `$0.24/$0.90`)
-- `deepseek/deepseek-v4.1-flash-uncensored-fast` (1M context, 131K max out, vision, tools, reasoning, `$0.28/$1.12`)
-- `bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw` (1M context, 65K max out, vision, tools, reasoning, `$0.2548/$0.98`)
+- `deepseek/deepseek-v4.1-flash-uncensored-fast` (DeepSeek V4.1 Flash 1214 Fast — ~200+ tok/s / 3× faster decode on 1214 weights, 1M context, 131K max out, vision, tools, reasoning, `$0.28/$1.12`)
 - `qwen/qwen4-35b-a3b-uncensored` (1M context, 131K max out, vision, tools, reasoning, `$0.058/$0.34`)
 - `zai-org/glm-5.3-flash-uncensored` (1M context, 131K max out, vision, tools, reasoning, `$0.30/$1.12`)
 - `zai-org/glm-5.3-uncensored` (1M context, 131K max out, tools, reasoning, `$1.35/$4.20`)
