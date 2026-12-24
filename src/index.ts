@@ -18,6 +18,7 @@ export type Bf16ChatModelId =
   | 'qwen/qwen4-35b-a3b-uncensored'
   | 'zai-org/glm-5.3-flash-uncensored'
   | 'zai-org/glm-5.3-uncensored'
+  | 'zai-org/glm-5.4-uncensored'
   | 'moonshotai/kimi-k3.1-pro-uncensored'
   | (string & {});
 
